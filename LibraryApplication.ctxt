@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=LibraryApplication
+comment0.text=\r\n\ Librarian\ \uD074\uB798\uC2A4\uC758\ \uC124\uBA85\uC744\ \uC791\uC131\uD558\uC138\uC694.\r\n\r\n\ @author\ (\uC791\uC131\uC790\ \uC774\uB984)\r\n\ @version\ (\uBC84\uC804\ \uBC88\uD638\ \uB610\uB294\ \uC791\uC131\uD55C\ \uB0A0\uC9DC)\r\n
+comment1.params=
+comment1.target=LibraryApplication()
+comment2.params=borrower
+comment2.target=void\ registBorrower(Object.Borrower)
+comment3.params=book
+comment3.target=void\ registBook(Object.Book)
+comment4.params=
+comment4.target=void\ printBorrowAbleBook()
+comment5.params=
+comment5.target=void\ printLoanBook()
+comment6.params=borrowerName\ bookID
+comment6.target=void\ borrowBook(java.lang.String,\ int)
+comment7.params=bookID
+comment7.target=void\ returnBook(int)
+numComments=8
